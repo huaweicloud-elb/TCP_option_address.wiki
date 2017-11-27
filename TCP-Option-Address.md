@@ -1,17 +1,17 @@
-# TCP option address
+# TCP Option Address
 
-TCP option address (TOA) is kernel module which obtains the source IPv4 address from the option section of TCP header.
+The TCP Option Address (TOA) module is a kernel module that obtains the source IPv4 address from the option section of a TCP header.
 
-## How to use TOA module?
+## How to use the TOA module?
 
-The TOA kernel module is used on backend servers.
+The TOA kernel module is used on backend ECSs.
 
 ### Requirement
 
-The development environment for compiling the kernel module including:  
-- kernel headers and module library
-- gcc compiler
-- make tool
+The development environment for compiling the kernel module consists of: 
+- kernel headers and the module library
+- the gcc compiler
+- GNU Make tool
 
 ### Installation
 
@@ -31,6 +31,6 @@ Load the kernel module:
 sudo insmod toa.ko
 ```
 
-## Distributed license
+## Distribution license
 
 TOA is distributed under the terms of the GNU General Public License v2.0. The full terms and conditions of this license are detailed in the LICENSE file.
