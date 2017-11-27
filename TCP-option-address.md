@@ -8,11 +8,17 @@ The TOA kernel module is used on backend servers.
 
 ### Requirement
 
-The development environment for compiling the kernel module.
+The development environment for compiling the kernel module including:  
+- kernel headers and module library
+- gcc compiler
+- make tool
 
 ### Installation
 
 Download the source.
+```
+https://github.com/Huawei/TCP_option_address/archive/master.zip
+```
 
 Enter the source code directory and compile the module:
 ```
