@@ -4,7 +4,7 @@ The TCP Option Address (TOA) module is a kernel module that obtains the source I
 
 ## How to use the TOA module?
 
-The TOA kernel module is used on the server side. The option section of the TCP SYN packet to the server should be be filled with the source IP address of a client.
+The TOA kernel module is used on the server side.
 
 ### Requirement
 
