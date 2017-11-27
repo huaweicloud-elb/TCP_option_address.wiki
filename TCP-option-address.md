@@ -4,7 +4,7 @@ TCP option address (TOA) is kernel module which obtains the source IPv4 address 
 
 ## How to use TOA module?
 
-The TOA kernel module is used on backend servers to obtain the real IP address of a client.
+The TOA kernel module is used on backend servers.
 
 ### Requirement
 
