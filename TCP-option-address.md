@@ -8,9 +8,22 @@ The TOA kernel module is used on backend servers to obtain the real IP address o
 
 ### Requirement
 
-- The development environment for compiling the kernel module.
+The development environment for compiling the kernel module.
 
-### TCP option address
+### Installation
+
+Download the source.
+
+Enter the source code directory and compile the module:
+```
+cd src
+make
+```
+
+Load the kernel module:
+```
+sudo insmod toa.ko
+```
 
 ## Distributed license
 
