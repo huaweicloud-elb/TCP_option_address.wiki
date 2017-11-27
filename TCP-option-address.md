@@ -15,7 +15,7 @@ The development environment for compiling the kernel module including:
 
 ### Installation
 
-Download the source.
+Download and decompress the source package:
 ```
 https://github.com/Huawei/TCP_option_address/archive/master.zip
 ```
